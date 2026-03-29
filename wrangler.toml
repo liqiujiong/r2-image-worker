@@ -1,0 +1,10 @@
+name = "r2-image-worker"
+main = "src/index.js"
+compatibility_date = "2024-03-20"
+# 如果你的代码里用到了 nodejs 的原生 API 需要开启，这里我们保持默认
+# node_compat = true 
+
+# [核心配置]：将你的 R2 存储桶绑定到 Worker
+[[r2_buckets]]
+binding = "MY_BUCKET"           # 这是在 JS 代码里调用的变量名，不要改
+bucket_name = "mjapi-r2"  # 替换为你真实的 R2 Bucket 名称
